@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azzam Hakeem | Pakar Barista & Pencerita Kopi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Space+Grotesk:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="mainBody">
+    <div class="container">
+        <header id="top">
+            <div class="logo">Azzam Hakeem</div>
+            <p class="tagline">"Seni Kopi, Dedikasi Tanpa Henti"</p>
+            
+            <div class="btn-group">
+                <button class="theme-btn" onclick="setTheme('default')"><i class="fas fa-image"></i> Kafe Klasik</button>
+                <button class="theme-btn" onclick="setTheme('vibrant')"><i class="fas fa-bolt"></i> Tenaga Moden</button>
+                <button class="theme-btn" onclick="setTheme('coffee')"><i class="fas fa-coffee"></i> Aroma Kopi</button>
+            </div>
+
+            <!-- Butang Navigasi Utama di Page Utama -->
+            <div class="btn-group" style="margin-top: 40px; border-top: 1px solid var(--glass-border); padding-top: 30px;">
+                <a href="#about" class="element-btn" style="margin-top: 0;"><i class="fas fa-user"></i> Profil</a>
+                <a href="#philosophy" class="element-btn" style="margin-top: 0;"><i class="fas fa-heart"></i> Falsafah</a>
+                <a href="#career" class="element-btn" style="margin-top: 0;"><i class="fas fa-briefcase"></i> Kerjaya</a>
+                <a href="#expertise" class="element-btn" style="margin-top: 0;"><i class="fas fa-star"></i> Kepakaran</a>
+                <a href="#gallery" class="element-btn" style="margin-top: 0;"><i class="fas fa-images"></i> Galeri</a>
+                <a href="#contact-me" class="element-btn" style="margin-top: 0;"><i class="fas fa-envelope"></i> Hubungi</a>
+            </div>
+        </header>
+
+        <main>
+            <!-- Seksyen Pengenalan Diri -->
+            <section class="glass-card" id="about">
+                <div class="profile-wrapper">
+                    <img src="profile.jpg/profile.jpg.jpeg" alt="Azzam Hakeem" class="profile-img">
+                    <div class="intro-text">
+                        <h2>Latar Belakang</h2>
+                        <h3>Hai, Saya Azzam Hakeem.</h3>
+                        <p>Sebagai seorang pencinta seni kopi percaya bahawa setiap cawan espresso mempunyai cerita tersendiri. Bermula dengan minat yang mendalam, kini saya mengabdikan diri dalam dunia kopi istimewa untuk mencari keseimbangan rasa yang sempurna.</p>
+                        
+                        <div class="highlight-box">
+                            "Visi saya adalah untuk mengangkat martabat industri kopi tempatan melalui kemahiran barista yang teliti dan layanan pelanggan yang ikhlas dari hati."
+                        </div>
+
+                        <p>Dengan pengalaman lebih setahun di bar kopi, saya telah mengasah kebolehan dalam mengendalikan pelbagai mesin espresso, memahami profil biji kopi, dan yang paling penting saya dapat membina hubungan yang baik dengan setiap pengunjung kafe.</p>
+
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <label>Identiti</label>
+                                <p>Muhammad Azzam Hakeem</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Umur</label>
+                                <p>18 Tahun</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Status</label>
+                                <p>Bujang</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Lokasi</label>
+                                <p>Arau, Perlis</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Bahasa</label>
+                                <p>Bahasa Melayu & Inggeris</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Keperibadian</label>
+                                <p>estetik</p>
+                            </div>
+                        </div>
+                        <button class="element-btn" onclick="alert('Terima kasih kerana membaca profil saya!')">Ketahui Lebih Lanjut</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seksyen Falsafah Kopi -->
+            <section class="glass-card" id="philosophy">
+                <h2>Falsafah Kerja & Kopi</h2>
+                <div class="grid">
+                    <div>
+                        <h4 style="color: var(--primary-accent); margin-bottom: 10px;"><i class="fas fa-heart"></i> Dedikasi Perkhidmatan</h4>
+                        <p style="font-size: 0.95rem; opacity: 0.85;">Bagi saya, pelanggan bukan sekadar pembeli, tetapi tetamu. Saya memastikan setiap interaksi dapat meninggalkan kesan positif yang membuatkan mereka ingin kembali untuk membeli lagi secawan kopi.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary-accent); margin-bottom: 10px;"><i class="fas fa-microscope"></i> Ketelitian Teknikal</h4>
+                        <p style="font-size: 0.95rem; opacity: 0.85;">bermula daripada sukatan biji kopi arabica yang dipanggang dan disukat berdasarkan kuantiti bersesuaian dengan selera pelanggan, serta kaedah menghangatkan susu yang berkualiti tinggi mampu memberikan sebuah rasa nikmat bagi penggemar kopi.</p>
+                    </div>
+                </div>
+                <button class="element-btn" onclick="alert('Kopi yang sempurna bermula dari hati.')">Lihat Falsafah</button>
+            </section>
+
+            <div class="grid">
+                <!-- Pengalaman Kerja -->
+                <section class="glass-card experience-card" id="career">
+                    <h2>Laluan Kerjaya</h2>
+                    <div style="margin-bottom: 30px;">
+                        <h4>Barista Utama @ Arauberry</h4>
+                        <span class="role-meta">Arau, Perlis | 1 Tahun (Terkini)</span>
+                        <ul>
+                            <li>Menguruskan bar kopi secara solo dan berkumpulan dengan efisien.</li>
+                            <li>Menghasilkan pelbagai menu kopi berasaskan espresso dengan kualiti konsisten.</li>
+                            <li>Melakukan penyelenggaraan harian mesin espresso dan pengisar kopi.</li>
+                            <li>Memberikan konsultasi menu kepada pelanggan mengikut citarasa mereka.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Kakitangan Am @ Chortiez & Co</h4>
+                        <span class="role-meta">6 Bulan (Asas Perkhidmatan)</span>
+                        <ul>
+                            <li>Mempelajari asas pengurusan stok dan kebersihan ruang kerja.</li>
+                            <li>Membina keyakinan diri dalam berkomunikasi dengan pelbagai lapisan pelanggan.</li>
+                            <li>Menyokong operasi harian untuk memastikan kelancaran perkhidmatan.</li>
+                        </ul>
+                    </div>
+                    <button class="element-btn" onclick="alert('Pengalaman adalah guru terbaik.')">Butiran Kerjaya</button>
+                </section>
+
+                <!-- Kemahiran & Kekuatan -->
+                <section class="glass-card" id="expertise">
+                    <h2>Kepakaran & Kekuatan</h2>
+                    <p style="margin-bottom: 20px; font-size: 0.9rem; opacity: 0.8;">Kekuatan yang saya bawa ke dalam setiap tugasan:</p>
+                    <div style="margin-bottom: 25px;">
+                        <span class="skill-badge">Pakar Ekstraksi Espresso</span>
+                        <span class="skill-badge">Kemahiran Seni Latte</span>
+                        <span class="skill-badge">Tekstur Susu Sempurna</span>
+                        <span class="skill-badge">Pakar Penyediaan Manual</span>
+                        <span class="skill-badge">Pengurusan Hubungan Pelanggan</span>
+                        <span class="skill-badge">Kawalan Inventori</span>
+                        <span class="skill-badge">Keselamatan & Kebersihan Ruang Kerja</span>
+                        <span class="skill-badge">Kolaborasi Pasukan</span>
+                    </div>
+                    
+                    <h4 style="color: var(--primary-accent); margin-bottom: 15px;">Matlamat Masa Depan</h4>
+                    <p style="font-size: 0.95rem; opacity: 0.85;">Saya bercita-cita untuk mendalami ilmu pemanggangan kopi dan berhasrat untuk membuka ruang kopi sendiri agar dapat menyatukan orang ramai melalui tarikan kualiti kopi yang unggul.</p>
+                    <button class="element-btn" onclick="alert('Kemahiran teknikal dipadankan dengan minat mendalam.')">Lihat Kepakaran</button>
+                </section>
+            </div>
+
+            <!-- Galeri Gambar -->
+            <section class="glass-card" id="gallery">
+                <h2>Detik Inspirasi Kopi</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="galeri/kopi1.jpg.jpeg" alt="Arauberry">
+                        <div class="gallery-overlay"><span>Arauberry</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="galeri/kopi2.jpg.jpeg" alt="Espresso">
+                        <div class="gallery-overlay"><span>Arauberry</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="galeri/kopi3.jpg.jpeg" alt="Manual Brew">
+                        <div class="gallery-overlay"><span>Arauberry</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="galeri/kopi4.jpg.jpeg" alt="Biji Kopi">
+                        <div class="gallery-overlay"><span>Arauberry</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="galeri/kopi5.jpg.jpeg" alt="Suasana Kafe">
+                        <div class="gallery-overlay"><span>Arauberry</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="galeri/kopi6.jpg.jpeg" alt="Cawan Kopi">
+                        <div class="gallery-overlay"><span>Arauberry</span></div>
+                    </div>
+                </div>
+                <button class="element-btn" onclick="alert('Kopi adalah sebuah karya seni.')">Lihat Galeri Penuh</button>
+            </section>
+
+            <!-- Hubungi -->
+            <section class="glass-card" style="text-align: center;" id="contact-me">
+                <h2>Mari Berhubung</h2>
+                <p style="margin-bottom: 10px;">Mari bincangkan bagaimana saya boleh membawa nilai tambah kepada pasukan anda atau sekadar berkongsi idea tentang kopi.</p>
+                
+                <!-- Paparan Nombor Telefon yang Jelas -->
+                <div style="margin-bottom: 30px; font-size: 1.5rem; font-weight: 700; color: var(--primary-accent);">
+                    <i class="fas fa-phone-alt"></i> 017-5363825
+                </div>
+
+                <div class="btn-group">
+                    <a href="https://wa.me/60175363825" class="contact-btn">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Azzam
+                    </a>
+                    <a href="tel:0175363825" class="theme-btn">
+                        <i class="fas fa-phone"></i> Talian Terus
+                    </a>
+                </div>
+                
+                <!-- Borang Hubungi Tambahan -->
+                <form class="contact-form" style="margin-top: 40px; text-align: left; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: block; font-size: 0.8rem; color: var(--primary-accent); margin-bottom: 5px;">Nama Anda</label>
+                        <input type="text" placeholder="Masukkan nama penuh" style="width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: white; outline: none;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: block; font-size: 0.8rem; color: var(--primary-accent); margin-bottom: 5px;">Emel / No. Telefon</label>
+                        <input type="text" placeholder="Cara untuk saya hubungi anda semula" style="width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: white; outline: none;">
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; font-size: 0.8rem; color: var(--primary-accent); margin-bottom: 5px;">Mesej Anda</label>
+                        <textarea placeholder="Tuliskan pesanan anda di sini..." rows="4" style="width: 100%; padding: 12px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: white; outline: none; resize: none;"></textarea>
+                    </div>
+                    <button type="button" class="contact-btn" style="width: 100%; justify-content: center;" onclick="alert('Mesej anda telah dihantar! (Simulasi)')">Hantar Mesej</button>
+                </form>
+            </section>
+        </main>
+
+        <footer style="text-align: center; padding: 20px; opacity: 0.5; font-size: 0.75rem; letter-spacing: 2px;">
+            DIREKA DENGAN JIWA OLEH AZZAM HAKEEM &copy; 2024
+        </footer>
+    </div>
+
+    <script>
+        function setTheme(theme) {
+            const body = document.getElementById('mainBody');
+            body.className = ''; 
+            if (theme === 'vibrant') body.classList.add('gradient-theme');
+            if (theme === 'coffee') body.classList.add('coffee-theme');
+        }
+    </script>
+</body>
+</html>
